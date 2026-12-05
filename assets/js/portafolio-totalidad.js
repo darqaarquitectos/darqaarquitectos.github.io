@@ -1,7 +1,7 @@
 (()=>{
 const datasets={
   1:{name:'Portafolio 01',title:'Presentación resumida',count:15,folder:'portfolio-01',download:'assets/portfolios/pdfs/DARQA_Portafolio_01_Presentacion_Resumen.pdf'},
-  2:{name:'Portafolio 02',title:'Portafolio general',count:67,folder:'portfolio-02',download:'assets/portfolios/pdfs/DARQA_Portafolio_02_Portafolio_General.pdf'}
+  2:{name:'Portafolio 02',title:'Portafolio general',count:73,folder:'portfolio-02',download:'assets/portfolios/pdfs/DARQA_Portafolio_02_Portafolio_General.pdf'}
 };
 const viewer=document.getElementById('portfolioViewer');
 const image=document.getElementById('viewerImage');
@@ -23,7 +23,13 @@ function render(){
   const item=sequence[position]; const d=datasets[item.portfolio];
   kicker.textContent=d.name;
   title.textContent=d.title;
-  image.src=`assets/portfolios/${d.folder}/page-${item.page}.jpg`;
+
+const pageNumber = d.folder === 'portfolio-02'
+  ? String(item.page).padStart(2, '0')
+  : String(item.page);
+
+
+  image.src=`assets/portfolios/${d.folder}/page-${pageNumber}.jpg`;
   image.alt=`${d.name}, página ${item.page}`;
   counter.textContent=`${position+1} / ${sequence.length}`;
   download.href=d.download;
@@ -33,7 +39,15 @@ function render(){
   prev.style.visibility=position===0?'hidden':'visible';
   next.style.visibility=position===sequence.length-1?'hidden':'visible';
   // Preload adjacent pages so navigation feels immediate.
-  [position-1,position+1].forEach(i=>{if(sequence[i]){const pre=new Image();const x=sequence[i];pre.src=`assets/portfolios/${datasets[x.portfolio].folder}/page-${x.page}.jpg`;}});
+  [position-1,position+1].forEach(i=>{if(sequence[i]){const pre=new Image();const x=sequence[i];
+    
+    const preloadPageNumber = datasets[x.portfolio].folder === 'portfolio-02'
+  ? String(x.page).padStart(2, '0')
+  : String(x.page);
+
+pre.src = `assets/portfolios/${datasets[x.portfolio].folder}/page-${preloadPageNumber}.jpg`;
+  
+  }});
 }
 function openViewer(mode){
   previousFocus=document.activeElement;

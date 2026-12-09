@@ -236,9 +236,11 @@ window.DARQA_PROJECTS = [
     "etapa_profesional": "Etapa documentada en portafolio",
     "destacado": false,
     "fotografias": [
-      "assets/images/projects/chilis-plaza-san-miguel/01.webp",
-      "assets/images/projects/chilis-plaza-san-miguel/02.webp",
-      "assets/images/projects/chilis-plaza-san-miguel/03.webp"
+    "assets/images/projects/chilis-plaza-san-miguel/01.webp",
+    "assets/images/projects/chilis-plaza-san-miguel/02.webp",
+    "assets/images/projects/chilis-plaza-san-miguel/03.webp",
+    "assets/images/projects/chilis-plaza-san-miguel/04.webp",
+    "assets/images/projects/chilis-plaza-san-miguel/05.webp"
     ],
     "datos_tecnicos": {
       "año": "2023",
@@ -269,5 +271,29 @@ window.DARQA_PROJECTS = [
       "tipo": "Franquicia"
     },
     "estado_validacion": "Contenido documental incorporado; procedencia sujeta a revisión final de Alejandra"
+  },
+{
+ "id": "chilis-balta",
+    "nombre": "Chili's Balta",
+    "marca": "Chili's",
+    "categoria": "Franquicias",
+    "descripcion": "Diseño y acondicionamiento de restaurante Chili's en el local de Balta, Miraflores.",
+    "procedencia": "DARQA",
+    "etapa_profesional": "Etapa documentada en portafolio",
+    "destacado": false,
+    "fotografias": [
+      "assets/images/projects/chilis-balta/01.webp",
+      "assets/images/projects/chilis-balta/02.webp",
+      "assets/images/projects/chilis-balta/03.webp"
+    ],
+    "datos_tecnicos": {
+      "año": "2023",
+      "ubicación": "Malecón de la Reserva 28 de Julio 169, Miraflores",
+      "área": "",
+      "tipo": "Franquicia"
+    },
+    "estado_validacion": "Datos incorporados desde el portafolio 2026; área pendiente de confirmación"
   }
+
+
 ];

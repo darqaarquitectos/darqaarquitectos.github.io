@@ -260,9 +260,8 @@ window.DARQA_PROJECTS = [
     "etapa_profesional": "Etapa documentada en portafolio",
     "destacado": false,
     "fotografias": [
-      "assets/images/projects/fu-sen-mercado-san-ramon/01.webp",
-      "assets/images/projects/fu-sen-mercado-san-ramon/02.webp",
-      "assets/images/projects/fu-sen-mercado-san-ramon/03.webp"
+      "assets/images/projects/fu-sen-mercado-san-ramon/fu-sen-mercado-san-ramon-01.jpg",
+      "assets/images/projects/fu-sen-mercado-san-ramon/fu-sen-mercado-san-ramon-02.jpg"
     ],
     "datos_tecnicos": {
       "año": "2021",
@@ -293,7 +292,101 @@ window.DARQA_PROJECTS = [
       "tipo": "Franquicia"
     },
     "estado_validacion": "Datos incorporados desde el portafolio 2026; área pendiente de confirmación"
-  }
+  },
+
+  {
+        "id": "criollada",
+        "nombre": "Criollada",
+        "marca": "Criollada",
+        "categoria": "Restaurantes",
+        "descripcion": "Proyecto de restaurante documentado en el Portafolio DARQA 2026.",
+        "procedencia": "DARQA",
+        "etapa_profesional": "Etapa documentada en portafolio",
+        "destacado": false,
+        "fotografias": [
+            "assets/images/projects/Criollada/criollada-01.jpg",
+            "assets/images/projects/Criollada/criollada-02.jpg",
+            "assets/images/projects/Criollada/criollada-03.jpg"
+        ],
+        "datos_tecnicos": {
+            "año": "2026",
+            "ubicación": "",
+            "área": "100 m²",
+            "tipo": "Restaurante"
+        },
+        "estado_validacion": "Contenido documental incorporado; procedencia sujeta a revisión final de la Arq. Alejandra."
+    },
+
+   {
+        "id": "umari-map-bellavista",
+        "nombre": "Umari Map Bellavista",
+        "marca": "Umari",
+        "categoria": "Franquicias",
+        "descripcion": "Creación de nueva marca a nivel Branding Arquitectónico - Gastro Lab DARQA.",
+        "procedencia": "DARQA",
+        "etapa_profesional": "Etapa documentada en portafolio",
+        "destacado": false,
+        "fotografias": [
+            "assets/images/projects/Umari/umari-01.jpg",
+            "assets/images/projects/Umari/umari-02.jpg",
+            "assets/images/projects/Umari/umari-03.jpg"
+        ],
+        "datos_tecnicos": {
+            "año": "2025",
+            "ubicación": "Bellavista",
+            "área": "325.91 m²",
+            "tipo": "Módulo / Restaurante - Franquicia"
+        },
+        "estado_validacion": "Contenido documental incorporado; datos procedentes del Portafolio DARQA 2026."
+    },
+
+    {
+    "id": "pollito-regalon-plaza-lima-sur",
+    "nombre": "Pollito Regalón - Plaza Lima Sur",
+    "marca": "Pollito Regalón",
+    "categoria": "Restaurantes",
+    "descripcion": "Proyecto de restaurante documentado en el Portafolio DARQA 2026.",
+    "procedencia": "DARQA",
+    "etapa_profesional": "Etapa documentada en portafolio",
+    "destacado": false,
+    "fotografias": [
+        "assets/images/projects/pollito-regalon/pollito-regalon-01.jpg",
+        "assets/images/projects/pollito-regalon/pollito-regalon-02.jpg",
+        "assets/images/projects/pollito-regalon/pollito-regalon-03.jpg"
+    ],
+    "datos_tecnicos": {
+        "año": "2023",
+        "ubicación": "Plaza Lima Sur",
+        "área": "838.4 m²",
+        "tipo": "Restaurante"
+    },
+    "estado_validacion": "Contenido documental incorporado; pendiente de validación final."
+},
+
+{
+    "id": "club-terrazas-camerinos-damas",
+    "nombre": "Club Terrazas - Camerinos Damas",
+    "marca": "Club Terrazas",
+    "categoria": "Hospitality",
+    "descripcion": "Proyecto de diseño y acondicionamiento de camerinos para damas del Club Terrazas, documentado en el Portafolio DARQA 2026.",
+    "procedencia": "DARQA",
+    "etapa_profesional": "Etapa documentada en portafolio",
+    "destacado": false,
+    "fotografias": [
+        "assets/images/projects/club-terrazas/club-terrazas-01.png",
+        "assets/images/projects/club-terrazas/club-terrazas-02.png",
+        "assets/images/projects/club-terrazas/club-terrazas-03.png",
+        "assets/images/projects/club-terrazas/club-terrazas-04.png"
+    ],
+    "datos_tecnicos": {
+        "año": "2026",
+        "ubicacion": "",
+        "área": "",
+        "tipo": "Hospitality"
+    },
+    "estado_validacion": "Contenido documental incorporado; datos técnicos pendientes de confirmación."
+}
+
 
 
 ];
